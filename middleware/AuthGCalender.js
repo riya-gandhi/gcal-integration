@@ -1,3 +1,5 @@
+// neend nhi ayega
+// frist not to use express router here as this file is only for authorization purpose
 const fs = require("fs").promises;
 const path = require("path");
 const process = require("process");
